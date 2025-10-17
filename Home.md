@@ -35,8 +35,8 @@ If you’re new to coding, start here:
      ```
 
 2. **Learn the Basics**
-   - [Python Basics Guide](./Python-Basics)
-   - [C++ Basics Guide](./C++-Basics)
+   - [Python Basics](./Python)
+   - [C++ Basics](./C)
 
 3. **Join Our Projects**
    - Contribute to open club projects
