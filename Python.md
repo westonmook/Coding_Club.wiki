@@ -96,7 +96,7 @@ def add(a, b=1):
 
 ## 5. Data Structures
 
-### 🗃 Lists
+### Lists
 ```python
 nums = [1, 2, 3]
 nums.append(4)
