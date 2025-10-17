@@ -1,4 +1,4 @@
-# C++ Basics — Quick Reference Guide
+# C++ Basics
 > [C++ tutorial link](https://www.geeksforgeeks.org/cpp/c-plus-plus/)
 
 ---
