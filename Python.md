@@ -1,7 +1,10 @@
 # Python Basics
-[Python tutorial](https://www.geeksforgeeks.org/python/python-programming-language-tutorial/)
-[Bro Code python tutorial] (https://www.youtube.com/watch?v=ix9cRaBkVe0&t=41351s)
 > Extra resources for learning Python
+
+[Python tutorial](https://www.geeksforgeeks.org/python/python-programming-language-tutorial/)
+
+[Bro code python tutorial](https://www.youtube.com/watch?v=ix9cRaBkVe0&t=41351s)
+
 
 
 
