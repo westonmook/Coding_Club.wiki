@@ -3,9 +3,13 @@
 
 [Python tutorial](https://www.geeksforgeeks.org/python/python-programming-language-tutorial/)
 
-[Bro code python tutorial](https://www.youtube.com/watch?v=ix9cRaBkVe0&t=41351s)
+[Bro Code python tutorial](https://www.youtube.com/watch?v=ix9cRaBkVe0&t=41351s)
 
+[Bro Code NumPy tutorial](https://www.youtube.com/watch?v=VXU4LSAQDSc&t=159s)
 
+[Bro Code Matplotlib tutorial](https://www.youtube.com/watch?v=c9vhHUGdav0)
+
+[Bro Code Pandas tutorial](https://www.youtube.com/watch?v=VXtjG_GzO7Q&t=1s)
 
 
 ## Table of Contents
